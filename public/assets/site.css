@@ -7,10 +7,11 @@
   --ink: #1b1611;
   --ink-2: #4d4436;
   --rule: #d6d6d6;
-  --orange: #d9560f;
-  --orange-ink: #a63f06;
+  --orange: #0f8b8d; /* was orange #d9560f; teal since 2026-12-01 */
+  --orange-ink: #0a6466; /* darker #0f8b8d for small text on white (was #a63f06) */
   --gold: #ffc531;
   --gold-2: #e09a12;
+  --foot-accent: #0f8b8d; /* footer accent (was gold), 2026-12-01 */
   --teal: #1e5f5b;
   --cab: #160f1d;
   --cab-2: #251b31;
@@ -145,15 +146,15 @@ p { margin: 0 0 1em; }
 
 /* ---------- Footer ---------- */
 .site-footer { margin-top: clamp(64px, 10vw, 120px); background: var(--ink); color: var(--paper); }
-.site-footer a { color: var(--paper); text-decoration-color: var(--gold); }
-.site-footer a:hover { color: var(--gold); }
-.site-footer :focus-visible { outline-color: var(--gold); }
+.site-footer a { color: var(--paper); text-decoration-color: var(--foot-accent); }
+.site-footer a:hover { color: var(--foot-accent); }
+.site-footer :focus-visible { outline-color: var(--foot-accent); }
 .foot { display: grid; gap: 32px; padding-block: 48px 36px; }
 .foot-mark { font: 700 clamp(2.2rem, 1.4rem + 4vw, 4rem)/1 var(--display); letter-spacing: -0.01em; margin: 0 0 12px; }
-.foot-mark span { color: var(--gold); }
+.foot-mark span { color: var(--foot-accent); }
 .foot-line { max-width: 34ch; color: #d7ccb5; margin: 0; }
 .foot-cols { display: flex; flex-wrap: wrap; gap: 32px 56px; }
-.foot h2 { font: 400 1.15rem/1 var(--pixel); letter-spacing: 0.06em; text-transform: uppercase; color: var(--gold); margin: 0 0 10px; }
+.foot h2 { font: 400 1.15rem/1 var(--pixel); letter-spacing: 0.06em; text-transform: uppercase; color: var(--foot-accent); margin: 0 0 10px; }
 .foot ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .foot li { white-space: nowrap; line-height: 1.3; }
 .foot-base { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-block: 18px 28px; border-top: 1px solid #4a4134; color: #bfb39b; font-size: 0.9rem; }
@@ -744,3 +745,20 @@ button.btn { font-family: var(--display); }
 .contact-aside p { margin: 0; }
 .cf-turnstile { min-height: 65px; }
 main:has(> .cta-band:last-child) + .site-footer { margin-top: 0; border-top: 0; }
+
+/* ---------- Home: Design section (services boxes + selected work) ---------- */
+.sec-head .hire { margin-top: 14px; color: var(--ink); }
+.sec-head .hire .textlink { margin-top: 0; }
+.hire-or { color: var(--ink-2); font-size: 1rem; margin-left: 6px; }
+.svc { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+.svc li { border: 2px solid var(--ink); background: var(--paper); padding: 22px 22px 6px; box-shadow: 4px 4px 0 var(--ink); }
+.svc h3 { font-size: clamp(1.3rem, 1.15rem + 0.6vw, 1.6rem); font-weight: 700; margin: 0 0 10px; }
+.svc p { color: var(--ink-2); font-size: 1rem; }
+@media (min-width: 52rem) { .svc { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; } }
+.work-label { font: 400 1.3rem/1 var(--pixel); letter-spacing: 0.06em; text-transform: uppercase; margin: clamp(48px, 7vw, 80px) 0 0; padding-bottom: 12px; border-bottom: 1px solid var(--rule); }
+#web .row:first-of-type { padding-top: 36px; }
+/* Logo-mark panel for a project shown without screenshots (same 16:9-ish box as a screenshot). */
+.art-mark { display: grid; place-items: center; aspect-ratio: 1600 / 822; background: #F4EFE6; }
+.row-art .art-mark img { width: 28%; height: auto; }
+.row-copy .scope { font-size: 0.95rem; }
+.work-more { margin: 28px 0 0; }

@@ -72,3 +72,13 @@
 - [x] Every page at 390px and 1440px: no horizontal overflow, one h1, every img has alt, no JS errors, no broken internal links or assets (except the expected trailer.mp4 and Clawtastrophe card placeholders).
 - [x] Reduced motion: no typing/blinking, still coin, still CoinOp logo (PNG), no video autoplay, galleries as strip/grid.
 - [x] Contrast: all text pairs ≥ 4.5:1 except orange display type (3.2:1, large text only).
+
+## Round 4 (2026-12-01): Design section on the home page
+- Home "Web design" section replaced in place by "Design": three service boxes (Logos and branding, Print design, Websites), a "Hire me for design" link to /contact plus trevor@rigtech.dev, then selected work: American Scientific and the doula brand project, plus "All design and web work".
+- Selected work: American Scientific website; American Scientific print and brand (spectrum poster, links to trevorriggle.design/design/american-scientific); Taranto's Pizzeria menu (links to trevorriggle.design/design/tarantos). Images and copy adapted from the trevorriggledesign repo, re-encoded into assets/web/amsci-design/ and assets/web/tarantos/.
+- Doula project shown unnamed with only the leaf mark (public/assets/web/doula/leaves.svg, a neutral copy of the case study's leaves SVG) until the client OKs being named. Status: In progress.
+- Menu label "Web Design" → "Design" on every page; URL stays /web-design.
+- Home search description now mentions graphic design. Title, OG text, hero, CoinOp panel and footers unchanged.
+- trevor@rigtech.dev only in the Design section and on /contact. Footers, press kit, support, policies, form error messages and the form's destination stay on hello@rigtech.dev.
+- Case study source files (RIG Tech case study/) stay outside public/ and uncommitted.
+- Don't deploy until Trevor confirms trevor@rigtech.dev receives mail.

@@ -17,7 +17,9 @@ instead of one block repeated, and keeps the studio separate from its launch.
 | `--ink` | `#1b1611` | — | Text, rules, button lips |
 | `--ink-2` | `#4d4436` | — | Secondary text (≈ 8:1 on paper) |
 | `--rule` | `#d6d6d6` | — | Hairlines |
-| `--orange` | `#d9560f` | CoinOp's coin rim / thoosie's wordmark | Spot colour: links underline, "now" markers |
+| `--orange` | `#0f8b8d` | (was orange #d9560f; teal since 2026-12-01, name kept) | Spot colour: links underline, "now" markers, wordmark cursor |
+| `--orange-ink` | `#0a6466` | darker `--orange` | Small spot-colour text on white (labels, link hover) |
+| `--foot-accent` | `#0f8b8d` | (was gold in the footer) | Footer period, headings, link underlines |
 | `--gold` | `#ffc531` | CoinOp coin face | Primary buttons, the cursor, focus ring on dark |
 | `--teal` | `#1e5f5b` | thoosie scaffolding | "Live" status |
 | `--cab` | `#160f1d` | CoinOp's Mint / Album screens | The CoinOp cabinet panel |
@@ -47,9 +49,9 @@ Hierarchy comes from size and weight contrast: huge Tomorrow headlines, 18px bod
 
 ## Layout
 - Mobile-first single column, 20px gutters; a 12-column grid at ≥ 62rem inside a 1200px stage.
-- Nav: Web Design · Games (dropdown) · Apps · Contact. On phones the nav takes its own row under the wordmark.
+- Nav: Design (→ /web-design) · Games (dropdown) · Apps · Contact. On phones the nav takes its own row under the wordmark.
 - Home: header → a one-column statement (headline, then one line, same left edge) → full-bleed CoinOp
-  cabinet → Web design (one row) → Games (three cards) → Apps (one row) → footer.
+  cabinet → Design (three service boxes, "Hire me for design" link, selected-work rows) → Games (three cards) → Apps (one row) → footer.
 - Rows are always art left, copy right (never mirrored). Section heads put any note *under* the heading,
   never pushed to the far side.
 - Game pages: hero → trailer/gallery → specifics → small print.
