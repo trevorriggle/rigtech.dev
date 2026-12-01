@@ -145,7 +145,7 @@ p { margin: 0 0 1em; }
 }
 
 /* ---------- Footer ---------- */
-.site-footer { margin-top: clamp(64px, 10vw, 120px); background: var(--ink); color: var(--paper); }
+.site-footer { margin-top: clamp(64px, 10vw, 120px); background: #000000; color: var(--paper); }
 .site-footer a { color: var(--paper); text-decoration-color: var(--foot-accent); }
 .site-footer a:hover { color: var(--foot-accent); }
 .site-footer :focus-visible { outline-color: var(--foot-accent); }
@@ -762,3 +762,45 @@ main:has(> .cta-band:last-child) + .site-footer { margin-top: 0; border-top: 0; 
 .row-art .art-mark img { width: 28%; height: auto; }
 .row-copy .scope { font-size: 0.95rem; }
 .work-more { margin: 28px 0 0; }
+
+/* ---------- Branding page + case study (2026-12-01) ---------- */
+.aps-panel { background: #F4EFE6; }
+.row-art .aps-panel img, .cs-pair .aps-panel img { width: 52%; height: auto; }
+/* Two pieces side by side inside one framed row-art (before/after, or mark + application). */
+.ba { display: grid; grid-template-columns: 1fr 2fr; gap: 2px; background: var(--ink); }
+.ba.ba-even { grid-template-columns: 1fr 1fr; }
+.ba-cell { position: relative; display: grid; place-items: center; background: #ffffff; padding: 14px; min-width: 0; }
+.ba.ba-even .ba-cell { padding: 0; }
+.ba.ba-even .ba-cell { display: block; }
+.ba.ba-even .ba-cell picture { display: block; width: 100%; }
+.ba.ba-even .ba-cell img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; }
+.ba-label { position: absolute; left: 8px; top: 8px; font: 400 1rem/1 var(--pixel); letter-spacing: 0.06em; text-transform: uppercase; background: var(--ink); color: #ffffff; padding: 4px 6px; }
+/* Case study page */
+.cs { display: grid; gap: clamp(24px, 4vw, 48px); }
+.cs figure { margin: 0; }
+.cs img, .cs picture { width: 100%; height: auto; }
+.cs-phones { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(10px, 2vw, 32px); }
+@media (min-width: 62rem) { .cs-phones { max-width: 960px; margin-inline: auto; width: 100%; } }
+.cs .blocks { margin-top: 0; }
+@media (min-width: 62rem) { .cs .blocks { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.cs-pair { display: grid; gap: clamp(16px, 3vw, 32px); align-items: start; }
+@media (min-width: 48rem) { .cs-pair { grid-template-columns: 1fr 1fr; } }
+.cs-pair .art-mark { aspect-ratio: 1444 / 844; }
+.cs figcaption { background: var(--paper); padding: 10px 0 0; font: 600 0.95rem/1.2 var(--display); }
+.cs-pair .frame-ink { background: var(--paper); }
+.cs-pair .frame-ink { border: 0; }
+.cs-pair .frame-ink > .art-mark { display: grid; border: 2px solid var(--ink); }
+.cs-pair .frame-ink > picture { display: block; border: 2px solid var(--ink); }
+.cs-brand h3 { font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem); margin-bottom: 14px; }
+.cs-brand p { color: var(--ink-2); margin-top: 14px; }
+.swatches { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 14px; }
+.swatches li { display: grid; gap: 6px; justify-items: start; }
+.swatches .sw { width: 72px; height: 72px; border: 2px solid var(--ink); }
+.swatches code { font-size: 0.85rem; color: var(--ink-2); }
+/* Phones: five menu items on one row. Keep labels on one line, drop the dropdown carets. */
+@media (max-width: 43.99rem) {
+  .site-nav > a, .nav-drop-btn { white-space: nowrap; font-size: 0.94rem; }
+  .site-nav { gap: 4px 10px; }
+}
+@media (max-width: 26rem) { .site-nav .caret { display: none; } .nav-drop-btn { gap: 0; } }
+@media (max-width: 22.5rem) { .site-nav { flex-wrap: wrap; justify-content: flex-start; column-gap: 14px; } }

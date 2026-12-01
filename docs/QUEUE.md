@@ -82,3 +82,9 @@
 - trevor@rigtech.dev only in the Design section and on /contact. Footers, press kit, support, policies, form error messages and the form's destination stay on hello@rigtech.dev.
 - Case study source files (RIG Tech case study/) stay outside public/ and uncommitted.
 - Don't deploy until Trevor confirms trevor@rigtech.dev receives mail.
+
+## Round 5 (2026-12-01): Branding section, A Peaceful Season named
+- Main nav is now Web Design · Branding · Games · Apps · Contact (Web Design and Branding are separate dropdowns). Phones: labels don't wrap, carets hidden under 26rem, nav wraps to two rows only under 22.5rem.
+- New /branding (A Peaceful Season, American Scientific logo before/after, Taranto's character mark + menu) and /branding/a-peaceful-season (case study from the pack README, named version, website screenshots, business card, logo, brand colors).
+- A Peaceful Season named everywhere (Trevor's call). apeacefulseason.com still shows "Coming Soon", so no live-site link yet. Brochure images left out: both sides still show [NEEDS SUSAN] draft tags.
+- Images: assets/web/aps/ (screenshots, card, logo.svg with a viewBox added), assets/branding/ (AmSci logo before/after, Taranto's mark; from the trevorriggledesign repo).
