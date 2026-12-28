@@ -18,6 +18,11 @@ public/                 ← deployed (assets.directory in wrangler.jsonc)
   coinop/support.html   /coinop/support   (")
   coinop/trailer.mp4    /coinop/trailer.mp4  ← not there yet; the pages show a poster until it is
   thoosie.html          /thoosie
+  nuclear-hockey.html          /nuclear-hockey          Nuclear Hockey (own look: assets/nuclear-hockey/nh.css, no Google fonts)
+  nuclear-hockey/privacy.html  /nuclear-hockey/privacy  (linked from the game: never change these four addresses)
+  nuclear-hockey/terms.html    /nuclear-hockey/terms    (")
+  nuclear-hockey/support.html  /nuclear-hockey/support  (")
+                               App Store launch: paste the link into APP_STORE_LINK in nuclear-hockey.html
   contact.html          /contact (form, posts to /api/contact)
   404.html              served for any unknown path
   app-ads.txt           /app-ads.txt (AdMob; text/plain via _headers; don't edit)

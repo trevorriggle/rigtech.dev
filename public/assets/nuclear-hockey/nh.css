@@ -1,0 +1,88 @@
+/* Nuclear Hockey pages only (/nuclear-hockey and its privacy, terms and support pages). Loaded after site.css.
+   Fonts are served from this site, not Google: the privacy text says we do not track. */
+@font-face { font-family: 'Atkinson Hyperlegible'; font-style: normal; font-weight: 400; font-display: swap; src: url(/assets/nuclear-hockey/fonts/atkinson-400-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Atkinson Hyperlegible'; font-style: normal; font-weight: 700; font-display: swap; src: url(/assets/nuclear-hockey/fonts/atkinson-700-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Barlow Condensed'; font-style: italic; font-weight: 800; font-display: swap; src: url(/assets/nuclear-hockey/fonts/barlow-condensed-italic-800-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Barlow Condensed'; font-style: italic; font-weight: 800; font-display: swap; src: url(/assets/nuclear-hockey/fonts/barlow-condensed-italic-800-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Tomorrow'; font-style: normal; font-weight: 600; font-display: swap; src: url(/assets/nuclear-hockey/fonts/tomorrow-600-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Tomorrow'; font-style: normal; font-weight: 700; font-display: swap; src: url(/assets/nuclear-hockey/fonts/tomorrow-700-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+.nh {
+  --paper: #0b0b0d; --paper-2: #1c1c22; --ink: #f4efe2; --ink-2: #c9c4b8; --rule: #35353d;
+  --yellow: #ffff00; --green: #37e65a;
+  --orange: var(--yellow); --orange-ink: var(--yellow); --gold: var(--yellow); --foot-accent: var(--yellow);
+  --heavy: "Barlow Condensed", "Arial Narrow", Impact, sans-serif;
+  --pixel: var(--heavy);
+  color-scheme: dark;
+}
+.nh ::selection { background: var(--yellow); color: #0b0b0d; }
+.nh .nav-menu { background: #0b0b0d; }
+.nh .site-footer { color: var(--ink); margin-top: 0; }
+.nh .site-footer a { color: var(--ink); }
+.nh .site-footer a:hover { color: var(--yellow); }
+.nh .foot h2, .nh .crumbs { font: italic 800 1.15rem/1 var(--heavy); }
+
+.nh-h, .nh .prose h1, .nh .prose h2 { font-family: var(--heavy); font-style: italic; font-weight: 800; text-transform: uppercase; letter-spacing: 0; line-height: 0.95; }
+.nh-h { font-size: clamp(2.8rem, 2rem + 4vw, 5.25rem); color: var(--ink); }
+/* The slanted bar in front of headings, as in the game's menus. */
+.nh-h::before { content: ""; display: inline-block; width: 0.16em; height: 0.8em; margin-right: 0.22em; background: var(--bar, var(--yellow)); transform: skewX(-12deg); vertical-align: -0.04em; }
+
+/* Hero */
+.nh-hero { position: relative; isolation: isolate; display: grid; align-items: end; min-height: min(46rem, 88vh); overflow: hidden; }
+.nh-hero > picture { position: absolute; inset: 0; z-index: -2; }
+.nh-hero > picture img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
+.nh-hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to bottom, transparent 35%, rgba(11, 11, 13, 0.82) 66%, #0b0b0d 97%); }
+.nh-hero-copy { display: grid; justify-items: center; text-align: center; padding-block: 18rem 40px; }
+.nh-hero h1 { margin: 0; font-size: 1rem; }
+.nh-hero h1 img { width: min(100%, 620px); height: auto; margin-inline: auto; }
+.nh-line { margin: 22px 0 0; font: italic 800 clamp(1.9rem, 1.4rem + 2.2vw, 3.1rem)/1 var(--heavy); color: var(--yellow); }
+.nh-sub { margin: 12px 0 0; max-width: 38ch; font-size: 1.15rem; line-height: 1.45; text-wrap: balance; }
+.nh-cta { margin-top: 26px; min-height: 60px; display: grid; place-items: center; }
+.nh-cta img { width: 180px; height: auto; }
+.nh-btn { position: relative; isolation: isolate; display: inline-flex; align-items: center; min-height: 58px; padding: 0 34px; font: italic 800 1.55rem/1 var(--heavy); color: #0b0b0d; white-space: nowrap; }
+.nh-btn::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--yellow); transform: skewX(-12deg); }
+
+/* Sections */
+.nh-sec { padding-top: clamp(64px, 9vw, 120px); }
+.nh-sec > .nh-h { margin-bottom: 14px; }
+.nh-lead { max-width: 56ch; margin: 0 0 clamp(28px, 4vw, 44px); color: var(--ink-2); font-size: 1.15rem; }
+.nh-shot { margin: 0; border: 2px solid var(--ink); background: var(--paper-2); overflow: hidden; }
+.nh-shot img { width: 100%; height: auto; }
+
+.nh-feats { display: grid; gap: clamp(48px, 7vw, 88px); }
+.nh-feat { display: grid; gap: 20px; }
+.nh-feat p { margin: 14px 0 0; max-width: 40ch; font-size: 1.15rem; color: var(--ink-2); }
+@media (min-width: 62rem) {
+  .nh-feat { grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); column-gap: 40px; align-items: center; }
+  .nh-feat .nh-h { font-size: 3.9rem; }
+}
+
+.nh-skaters { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+@media (min-width: 40rem) { .nh-skaters { gap: 14px; } }
+@media (min-width: 62rem) { .nh-skaters { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px; } }
+/* Lighter tiles, or the skaters' black gear disappears into the page. */
+.nh-skaters li { background: #565b68; }
+.nh-skaters img { width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; object-position: 50% 100%; padding: 12px 8px 0; }
+.nh-skaters span { display: block; padding: 9px 12px 10px; background: #1c1c22; font: italic 800 clamp(1.15rem, 0.9rem + 1vw, 1.5rem)/1 var(--heavy); color: var(--ink); white-space: nowrap; }
+
+.nh-menus { display: grid; gap: 32px 24px; }
+@media (min-width: 48rem) { .nh-menus { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.nh-menus h3 { margin: 0 0 12px; font-size: 2rem; }
+.nh-menus p { margin: 12px 0 0; color: var(--ink-2); }
+.nh-shop { --bar: var(--green); }
+.nh-shop h3 { color: var(--green); }
+.nh-shop .nh-shot { border-color: var(--green); }
+
+.nh-end { margin: clamp(56px, 8vw, 96px) 0 0; font: italic 800 clamp(1.7rem, 1.3rem + 1.8vw, 2.6rem)/1.1 var(--heavy); text-transform: uppercase; text-wrap: balance; }
+.nh-links { display: flex; flex-wrap: wrap; gap: 12px 32px; margin-top: 28px; padding-block: 24px clamp(56px, 8vw, 96px); border-top: 2px solid var(--ink); font: italic 800 1.5rem/1.2 var(--heavy); }
+
+/* Privacy, terms, support */
+.nh .doc { padding-bottom: clamp(64px, 9vw, 110px); }
+.nh .prose h1 { font-size: clamp(2.6rem, 1.9rem + 3.4vw, 4.4rem); }
+.nh .prose h2 { font-size: clamp(1.6rem, 1.4rem + 0.8vw, 2rem); line-height: 1.05; border-top: 1px solid var(--rule); }
+.nh .prose a { overflow-wrap: anywhere; }
+.nh .side-card { background: var(--paper-2); box-shadow: none; }
+.nh .side-title, .nh .side-links { font-family: var(--heavy); font-style: italic; font-weight: 800; font-size: 1.3rem; }
+.nh .side-title { font-size: 1.7rem; }
+.nh .faq dt { font: 700 1.1rem/1.4 var(--body); color: var(--ink); }
+.nh mark { background: #ff3b3b; color: #ffffff; padding: 0 0.3em; }
